@@ -1,0 +1,28 @@
+# Gradle files
+.gradle/
+build/
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+captures/
+.cxx/
+
+# Log files
+*.log
+
+# APK / output files (use GitHub Releases instead)
+*.apk
+*.aab
+app/release/
+app/debug/
+
+# Keystore files
+*.jks
+*.keystore
+
+# OS files
+.DS_Store

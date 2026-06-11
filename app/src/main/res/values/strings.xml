@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Maze Game</string>
+
+    <!-- Start screen -->
+    <string name="start_game">Start game</string>
+    <string name="resume_game">Resume</string>
+    <string name="instructions">Navigate from the start room to the exit (room 0).\nGreen buttons = open doors, gray buttons = no door.\nSome doors are one-way!</string>
+
+    <!-- Game screen -->
+    <string name="dir_left">Left</string>
+    <string name="dir_right">Right</string>
+    <string name="dir_up">Up</string>
+    <string name="dir_down">Down</string>
+    <string name="room_coords">Room (%1$d, %2$d)</string>
+    <string name="room_value">Value: %1$d (doors: %2$d)</string>
+    <string name="room_coords_placeholder">Room (0, 0)</string>
+    <string name="room_value_placeholder">Value: 0</string>
+
+    <!-- Result screen -->
+    <string name="you_win">You win! 🎉</string>
+    <string name="you_win_sub">You reached the exit room (value 0).</string>
+    <string name="play_again">Play again</string>
+    <string name="back_to_menu">Back to menu</string>
+</resources>
